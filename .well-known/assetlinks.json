@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.bitshukla.datrainer",
+        "sha256_cert_fingerprints": ["B3:6A:60:11:31:28:D6:81:A7:E0:00:B1:6C:65:DD:F5:C3:1A:0C:98:01:59:FE:06:53:F8:1A:88:DD:0C:7F:11"]
+      }
+    }]
